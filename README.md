@@ -1,6 +1,6 @@
 E-Commerce Customer & Sales Analytics — India (2024–2025)
 
-A full end-to-end data analytics project analyzing customer behavior and sales performance on a simulated Indian e-commerce platform across a 24-month period.
+A full end-to-end data analytics project analyzing customer behavior and sales performance on a simulated Indian e-commerce platform across 24 months.
 
 Tools: Excel · SQL (SQLite) · Python (Pandas, Matplotlib, Seaborn) · Tableau Public
 
@@ -110,7 +110,7 @@ Filters: city tier, payment method, order status, customer segment
 
 Win-back campaign for "At Risk (High Value)" segment (181 customers, ₹14.2L historical revenue)
 Investigate return rate (19.85%) — likely product description mismatches in Books and Electronics
-Tier 2 city promotions — currently only 18.5% of revenue despite large population base
+Tier 2 city promotions — currently only 18.5% of revenue despite a large population base
 Loyalty incentive for New Customers — cohort data shows most churn within 2 months
 UPI-linked offers to drive repeat purchases at near-zero friction
 
@@ -129,11 +129,9 @@ python analysis/python_analysis.py
 
 
 👩‍💻 Author
+Darshan Chumbale
 
-Ragha Akshaya
 
-
-GitHub: github.com/akshaya0027
-LinkedIn: linkedin.com/in/ragha-akshaya-30b0a42bb
-Tableau: Tableau Public Profile
-Email: raghaakshaya941@gmail.com
+GitHub: https://github.com/Darshanchumbale
+LinkedIn: www.linkedin.com/in/darshan-chumbale-69b74629a
+Email: dnch734@gmail.com
